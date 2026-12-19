@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#070d1a" />
+  <title>Smart Energy — Full Project Guide (EN / AR)</title>
+  <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-logo">SE</div>
+        <div class="brand-text">
+          <div class="brand-title">Smart Energy Project Guide</div>
+          <div class="brand-sub">Complete bilingual guide · شرح كامل للمشروع بالعربي والإنجليزي</div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="seg" role="group" aria-label="Language">
+          <button type="button" class="btn" id="lang-en" onclick="setLang('en')">EN</button>
+          <button type="button" class="btn" id="lang-ar" onclick="setLang('ar')">عربي</button>
+          <button type="button" class="btn" id="lang-both" onclick="setLang('both')">Both</button>
+        </div>
+        <button type="button" class="btn" id="theme-btn" onclick="toggleTheme()" title="Toggle theme">☀</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <aside class="sidebar">
+      <div class="sidebar-head">
+        <div class="sidebar-label">Sections</div>
+        <span class="swipe-hint">Swipe →</span>
+      </div>
+      <nav id="topic-nav" class="topic-nav"></nav>
+    </aside>
+
+    <div id="content" class="content"></div>
+  </main>
+
+  <button type="button" id="top-btn" class="top-btn hidden" onclick="scrollToTop()" aria-label="Back to top">↑</button>
+
+  <footer class="footer">
+    Smart Energy Grid Monitoring Pipeline · UK Carbon Intensity API · English &amp; العربية · Offline Mobile &amp; PC Ready
+  </footer>
+
+  <script src="data.js?v=2"></script>
+  <script src="app.js?v=2"></script>
+</body>
+</html>
